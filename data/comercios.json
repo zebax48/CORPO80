@@ -1,0 +1,38 @@
+[
+  {
+    "id": "panaderia-dulce-vida",
+    "nombre": "Panadería Dulce Vida",
+    "representanteLegal": "Ana María López",
+    "administrador": "Carlos Gómez",
+    "direccion": "Cra. 80 #45-12, Medellín",
+    "contacto": "+57 300 123 4567",
+    "comuna": "Laureles - Estadio (Comuna 11)",
+    "categoria": "Alimentación y bebidas",
+    "subcategoria": "Panaderías y pastelerías",
+    "imagenUrl": "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": "repara-phone-80",
+    "nombre": "ReparaPhone 80",
+    "representanteLegal": "Juan Sebastián Ríos",
+    "administrador": "Laura Sánchez",
+    "direccion": "Av. 80 #32-20, Medellín",
+    "contacto": "+57 304 555 9988",
+    "comuna": "La Candelaria (Comuna 10)",
+    "categoria": "Tecnología y electrónica",
+    "subcategoria": "Venta y reparación de celulares",
+    "imagenUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": "barberia-el-clasico",
+    "nombre": "Barbería El Clásico",
+    "representanteLegal": "Diego Alejandro Pérez",
+    "administrador": "María Fernanda Ruiz",
+    "direccion": "Cl. 44 #79-15, Medellín",
+    "contacto": "+57 311 777 2233",
+    "comuna": "Belén (Comuna 16)",
+    "categoria": "Belleza y cuidado personal",
+    "subcategoria": "Peluquerías y barberías",
+    "imagenUrl": "https://images.unsplash.com/photo-1517832606299-7ae9b720a186?q=80&w=1200&auto=format&fit=crop"
+  }
+]
